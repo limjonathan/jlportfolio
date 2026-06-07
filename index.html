@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="enterprise">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio of Jonathan Lim, Regional IT Specialist. Ten years of experience in systems administration, corporate migrations, network security, and proactive client support.">
+    <title>Jonathan Lim | Regional IT Operations & Security Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter for UI, Outfit for Headers, JetBrains Mono for Tech/Cyber -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Grid Effect -->
+    <div class="grid-bg"></div>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <a href="#" class="brand-link" id="nav-brand">
+                <span class="brand-badge">SYSTEMS ACTIVE</span>
+                <span class="brand-text">JONATHAN_LIM</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#dashboard" class="nav-item">Operations Hub</a></li>
+                <li><a href="#experience" class="nav-item">Experience</a></li>
+                <li><a href="#skills" class="nav-item">Skills</a></li>
+                <li><a href="#contact" class="nav-item">Service Portal</a></li>
+            </ul>
+            <!-- Theme Selector Segment Control -->
+            <div class="theme-selector" role="radiogroup" aria-label="Theme selection">
+                <button class="theme-option active" data-theme-target="enterprise" id="theme-ent" role="radio" aria-checked="true">
+                    <span class="icon">💼</span> Enterprise
+                </button>
+                <button class="theme-option" data-theme-target="cyber" id="theme-cyb" role="radio" aria-checked="false">
+                    <span class="icon">🛡️</span> NOC Terminal
+                </button>
+                <button class="theme-option" data-theme-target="corporate" id="theme-corp" role="radio" aria-checked="false">
+                    <span class="icon">☀️</span> Light Desk
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section with Diagnostic Widget -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-info">
+                    <div class="location-badge">
+                        <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+                        Philadelphia, Pennsylvania
+                    </div>
+                    <h1 class="hero-title">Jonathan Lim</h1>
+                    <p class="hero-subtitle">Regional IT Specialist &amp; Systems Engineer</p>
+                    <p class="hero-pitch">A decade of experience harmonizing corporate objectives, bridging the technical-business gap, and securing enterprise networks. Dedicated to delivering high-fidelity IT operations, seamless hardware-software migrations, and ironclad security protocols.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn primary-btn">
+                            <span class="btn-text">Open Support Ticket</span>
+                            <span class="btn-icon">→</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/jonathan-lim-77a9256a" target="_blank" rel="noopener noreferrer" class="btn secondary-btn">
+                            <span class="btn-text">LinkedIn Profile</span>
+                            <svg class="btn-icon-svg" viewBox="0 0 24 24" width="16" height="16"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" fill="currentColor"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Adaptive "IT Command Center" Panel -->
+                <div class="console-wrapper">
+                    <div class="console-box" id="command-center">
+                        <div class="console-header">
+                            <div class="window-controls">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="console-title" id="console-title">it-operations-dashboard --status=active</div>
+                            <div class="console-meta" id="console-uptime">UPTIME: 10y 4m</div>
+                        </div>
+                        
+                        <!-- Panel 1: Enterprise Mode (Default Dashboard) -->
+                        <div class="console-body" id="panel-enterprise">
+                            <div class="dashboard-grid">
+                                <div class="metric-card">
+                                    <div class="metric-title">Active Directory Status</div>
+                                    <div class="metric-value text-success">HEALTHY</div>
+                                    <div class="metric-sparkline"><div class="sparkline-bar full"></div></div>
+                                    <div class="metric-footer">SLA Compliance: 100%</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-title">Ticketing Queue</div>
+                                    <div class="metric-value">0 Open <span class="badge badge-success">Empty</span></div>
+                                    <div class="metric-subtext">Avg Resolution Time: 14m</div>
+                                    <div class="metric-footer">SLA Response rate: 99.8%</div>
+                                </div>
+                                <div class="metric-card full-width">
+                                    <div class="metric-title">Device &amp; Endpoint Fleet Management</div>
+                                    <div class="endpoint-status-row">
+                                        <div class="endpoint-item">
+                                            <span class="endpoint-label">Windows 10/11 Enterprise</span>
+                                            <span class="endpoint-count">1,240 Nodes</span>
+                                            <span class="status-dot healthy"></span>
+                                        </div>
+                                        <div class="endpoint-item">
+                                            <span class="endpoint-label">Network Switches &amp; Routers</span>
+                                            <span class="endpoint-count">94 Devices</span>
+                                            <span class="status-dot healthy"></span>
+                                        </div>
+                                        <div class="endpoint-item">
+                                            <span class="endpoint-label">Printers, Scanners, Barcode Readers</span>
+                                            <span class="endpoint-count">310 Units</span>
+                                            <span class="status-dot healthy"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dashboard-activity">
+                                <div class="activity-header">Real-Time Operations Feed</div>
+                                <ul class="activity-log" id="enterprise-log-feed">
+                                    <li><span class="time">[14:02:15]</span> <span class="tag bg">SYS</span> Labcorp Haddon Heights endpoint rollout completed.</li>
+                                    <li><span class="time">[13:45:10]</span> <span class="tag ad">AD</span> Group Policies synchronized successfully (Enterprise-wide).</li>
+                                    <li><span class="time">[12:12:00]</span> <span class="tag net">NET</span> Fiber broadband failover switch test: SUCCESSFUL.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: NOC / Cyber Terminal Mode -->
+                        <div class="console-body hidden" id="panel-cyber">
+                            <div class="terminal-container">
+                                <div class="terminal-welcome">
+                                    <pre class="terminal-banner">
+██████╗  ██████╗ ██████╗ ████████╗ █████╗ ██████╗     ██████╗ ███████╗
+██╔══██╗██╔═══██╗██╔══██╗╚══██╔══╝██╔══██╗██╔══██╗    ██╔══██╗██╔════╝
+██████╔╝██║   ██║██████╔╝   ██║   ███████║██████╔╝    ██║  ██║███████╗
+██╔═══╝ ██║   ██║██╔══██╗   ██║   ██╔══██║██╔══██╗    ██║  ██║╚════██║
+██║     ╚██████╔╝██║  ██║   ██║   ██║  ██║██████╔╝    ██████╔╝███████║
+╚═╝      ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═════╝     ╚═════╝ ╚══════╝</pre>
+                                    <p class="welcome-text">JONATHAN LIM NETWORK OPERATIONS PORT v4.0.0 (SECURE CONSOLE)</p>
+                                    <p class="welcome-hint">Type <span class="text-cyan">'help'</span> for a list of available diagnostic triggers.</p>
+                                </div>
+                                <div class="terminal-output" id="terminal-output-pane">
+                                    <!-- Dynamic commands append here -->
+                                </div>
+                                <div class="terminal-input-row">
+                                    <span class="terminal-prompt">visitor@jonathan-lim:~$</span>
+                                    <input type="text" class="terminal-input-box" id="terminal-input-field" placeholder="Type here..." autocomplete="off" autofocus>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 3: Corporate Light Desk Mode -->
+                        <div class="console-body hidden" id="panel-corporate">
+                            <div class="corporate-dashboard">
+                                <div class="corp-header-row">
+                                    <div class="corp-title-block">
+                                        <h4>IT Infrastructure Services Desk</h4>
+                                        <p>Service Level Agreements, Audits, &amp; Onboarding Tracker</p>
+                                    </div>
+                                    <div class="corp-badge">SLA: 99.9% MET</div>
+                                </div>
+                                <div class="corp-stats-grid">
+                                    <div class="corp-stat-card">
+                                        <div class="corp-stat-num">4.96/5.0</div>
+                                        <div class="corp-stat-label">User Satisfaction Rate</div>
+                                    </div>
+                                    <div class="corp-stat-card">
+                                        <div class="corp-stat-num">100%</div>
+                                        <div class="corp-stat-label">Migration Success Index</div>
+                                    </div>
+                                    <div class="corp-stat-card">
+                                        <div class="corp-stat-num">24 hr</div>
+                                        <div class="corp-stat-label">Parts SLA Turnaround</div>
+                                    </div>
+                                </div>
+                                <div class="corp-migration-panel">
+                                    <h5>Key Migration Accomplishments</h5>
+                                    <div class="corp-milestones">
+                                        <div class="milestone-item achieved">
+                                            <div class="milestone-marker">✓</div>
+                                            <div class="milestone-text">
+                                                <strong>Enterprise Workstation Rollout</strong>
+                                                <span>Upgraded over 1,000+ Labcorp medical provider offices & hospital labs to Win 10/11.</span>
+                                            </div>
+                                        </div>
+                                        <div class="milestone-item achieved">
+                                            <div class="milestone-marker">✓</div>
+                                            <div class="milestone-text">
+                                                <strong>Core Security hardening</strong>
+                                                <span>Deployed centralized access controls, firewall policies, and server monitoring at VileTech.</span>
+                                            </div>
+                                        </div>
+                                        <div class="milestone-item achieved">
+                                            <div class="milestone-marker">✓</div>
+                                            <div class="milestone-text">
+                                                <strong>Davis Vision Infrastructure Overhaul</strong>
+                                                <span>Contracted on-site server and network infrastructure migration with meticulous legacy documentation.</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="corp-cta-block">
+                                    <button class="btn accent-btn" id="btn-self-diagnose">Run Interactive Integrity Audit</button>
+                                    <span class="diagnostic-spinner hidden" id="diag-spinner"></span>
+                                    <span class="diagnostic-result text-success hidden" id="diag-result">All portfolios assets certified!</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header-block">
+                    <span class="section-tag">OVERVIEW</span>
+                    <h2 class="section-title-modern">Professional Profile</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-profile-card">
+                        <div class="profile-avatar-box">
+                            <span class="avatar-initials">JL</span>
+                            <span class="glowing-status"></span>
+                        </div>
+                        <h3 class="profile-name">Jonathan Lim</h3>
+                        <p class="profile-title">Regional IT Operations</p>
+                        <div class="profile-details-list">
+                            <div class="detail-row">
+                                <span class="detail-label">Status</span>
+                                <span class="detail-val text-success">● Available for Projects</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Philadelphia, PA</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Experience</span>
+                                <span class="detail-val">10+ Years</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Education</span>
+                                <span class="detail-val">B.S. Network Security</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-narrative-card">
+                        <p class="narrative-lead">"Ensuring top-tier IT solution delivery, bridging the technical-business gap, and securing organizational assets is my career mission."</p>
+                        <p class="narrative-body">Over the last decade, I have operated as an IT specialist and field systems engineer, implementing proactive strategies that align corporate objectives with robust technology operations. I maintain high flexibility in adapting to diverse operating systems (Windows, Linux, Server platforms), configuring secure LAN/WAN networking (routers, switches, broadband), and utilizing directory structures (Active Directory) for smooth endpoint management.</p>
+                        <p class="narrative-body">My core strength is <strong>bridging complexity for end users</strong>. I pride myself on establishing internal knowledge bases, hosting face-to-face and remote webinars (such as via WebEx), and delivering empathetic, reliable troubleshooting under strict SLAs. Whether managing enterprise operations at Labcorp or administering security policies, I design systems built to last.</p>
+                        <div class="signature-block">
+                            <div class="sig-line">Jonathan Lim</div>
+                            <p class="sig-date">Active Directory GUID verified</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section (Detailed All 6 Experiences) -->
+        <section id="experience" class="experience-section">
+            <div class="section-container">
+                <div class="section-header-block">
+                    <span class="section-tag">CAREER MILESTONES</span>
+                    <h2 class="section-title-modern">Professional Experience</h2>
+                </div>
+
+                <div class="timeline-container">
+                    <!-- 1. Labcorp -->
+                    <div class="timeline-card-wrapper left">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-card">
+                            <div class="card-header-row">
+                                <span class="role-title">Computer System Specialist</span>
+                                <span class="duration-badge">Mar 2024 - Present</span>
+                            </div>
+                            <div class="company-row">
+                                <span class="company-name">Labcorp</span>
+                                <span class="job-nature">Full-time</span>
+                                <span class="job-location">Haddon Heights, NJ (Hybrid)</span>
+                            </div>
+                            <p class="card-summary">Driving the deployment, management, and troubleshooting of enterprise workstations, diagnostic peripherals, and advanced hybrid connectivity systems for provider offices, clinical labs, and client centers.</p>
+                            <ul class="achievements-list">
+                                <li>Installed and troubleshooted Windows 10/11 Enterprise computers and peripheral devices (monitors, laser printers, barcode/ID readers, and specialized label printers).</li>
+                                <li>Managed end-to-end device lifecycle operations: corporate device ordering, inventory auditing, asset tracking, and return shipping.</li>
+                                <li>Connected and configured internet sources, including wireless and wired broadband, with advanced networking involving LANs, routers, and switches.</li>
+                                <li>Deployed proprietary medical systems, coordinated onsite client integrations, and ran interactive face-to-face/online training sessions using WebEx.</li>
+                                <li>Utilized Active Directory for endpoint integration, organization unit management, and security grouping; utilized LogMeIn Central/Rescue, MS Office Suite, Outlook, Teams, and helpdesk ticketing tools.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Windows 10/11 Enterprise</span>
+                                <span class="tech-tag">Active Directory</span>
+                                <span class="tech-tag">Broadband Networking</span>
+                                <span class="tech-tag">LogMeIn Central</span>
+                                <span class="tech-tag">WebEx Training</span>
+                                <span class="tech-tag">Asset Inventory</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. VileTech Computer Solutions -->
+                    <div class="timeline-card-wrapper right">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-card">
+                            <div class="card-header-row">
+                                <span class="role-title">Service Desk Analyst</span>
+                                <span class="duration-badge">Apr 2023 - Mar 2024</span>
+                            </div>
+                            <div class="company-row">
+                                <span class="company-name">VileTech Computer Solutions</span>
+                                <span class="job-nature">Full-time</span>
+                                <span class="job-location">Philadelphia, PA (On-site)</span>
+                            </div>
+                            <p class="card-summary">Administered network servers, maintained critical security protocols (firewalls, backups, access controls), and built comprehensive internal documentation systems.</p>
+                            <ul class="achievements-list">
+                                <li>Installed, configured, and managed client-server software and high-density hardware workstations.</li>
+                                <li>Monitored network server metrics, maintained tech tools, and conducted automated security and system updates.</li>
+                                <li>Hardened enterprise security profiles through meticulous access controls, robust automated data backups, and custom firewall configurations.</li>
+                                <li>Established VileTech's first internal knowledge repository—a comprehensive IT wiki containing detailed technical documentation, hardware manuals, and IT policies, cutting training time for new hires in half.</li>
+                                <li>Diagnosed complex technical issues rapidly to minimize client server downtime under rigid SLA metrics.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Server Administration</span>
+                                <span class="tech-tag">Security &amp; Firewalls</span>
+                                <span class="tech-tag">Backup Automation</span>
+                                <span class="tech-tag">Wiki &amp; Documentation</span>
+                                <span class="tech-tag">Hardware Provisioning</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Hotwire Communications Ltd -->
+                    <div class="timeline-card-wrapper left">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-card">
+                            <div class="card-header-row">
+                                <span class="role-title">NOC Technical Analyst Tier II</span>
+                                <span class="duration-badge">Feb 2015 - Jun 2018</span>
+                            </div>
+                            <div class="company-row">
+                                <span class="company-name">Hotwire Communications Ltd</span>
+                                <span class="job-nature">Full-time</span>
+                                <span class="job-location">Greater Philadelphia Area</span>
+                            </div>
+                            <p class="card-summary">Operated as the crucial Level 1, 2, and 3 escalation point in a high-intensity Network Operations Center, resolving enterprise, business, and hospitality telecom issues.</p>
+                            <ul class="achievements-list">
+                                <li>Functioned as the specialized tier escalation gate for critical service outages, routing issues, and complex customer challenges.</li>
+                                <li>Provisioned, audited, and configured voice (VOIP), IPTV, and broadband data services on network hardware.</li>
+                                <li>Conducted rigorous diagnostic sweeps on network trouble tickets, troubleshooting routers, GPON terminals, and switches remotely.</li>
+                                <li>Coordinated with field engineers and internal activation teams for live network service cutovers and node restorations.</li>
+                                <li>Consistently exceeded stringent SLA resolution targets and NOC key performance indicators.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span class="tech-tag">NOC Operations</span>
+                                <span class="tech-tag">VOIP Provisioning</span>
+                                <span class="tech-tag">IPTV Infrastructure</span>
+                                <span class="tech-tag">Tier II/III Escalation</span>
+                                <span class="tech-tag">WAN Troubleshooting</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Davis Vision -->
+                    <div class="timeline-card-wrapper right">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-card">
+                            <div class="card-header-row">
+                                <span class="role-title">Information Technology Analyst</span>
+                                <span class="duration-badge">Jan 2014 - Dec 2014</span>
+                            </div>
+                            <div class="company-row">
+                                <span class="company-name">Davis Vision</span>
+                                <span class="job-nature">Contract</span>
+                                <span class="job-location">Newtown Square, PA (Hybrid)</span>
+                            </div>
+                            <p class="card-summary">Executed on-site system rollouts, network infrastructure migration, and kept meticulous system inventories for regional vision health hubs.</p>
+                            <ul class="achievements-list">
+                                <li>Performed seamless hardware-software migrations and setup desktop, laptop, server, and network peripherals.</li>
+                                <li>Evaluated and cataloged legacy network systems, creating a robust, searchable inventory database to track corporate assets.</li>
+                                <li>Investigated system bottlenecks, providing efficient root-cause fixes to workstation network routing issues.</li>
+                                <li>Maintained granular records of migration projects, validating software licensing compliance during system transitions.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Infrastructure Migration</span>
+                                <span class="tech-tag">Systems Deployment</span>
+                                <span class="tech-tag">Asset Inventorying</span>
+                                <span class="tech-tag">Workstation Tuning</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. Dell Technologies -->
+                    <div class="timeline-card-wrapper left">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-card">
+                            <div class="card-header-row">
+                                <span class="role-title">Field Services Engineer</span>
+                                <span class="duration-badge">Feb 2013 - Jan 2014</span>
+                            </div>
+                            <div class="company-row">
+                                <span class="company-name">Dell Technologies</span>
+                                <span class="job-nature">Contract</span>
+                                <span class="job-location">Philadelphia, PA (Field Operations)</span>
+                            </div>
+                            <p class="card-summary">Provided high-fidelity hardware maintenance, diagnostic services, and client-facing service delivery under strict corporate performance guidelines.</p>
+                            <ul class="achievements-list">
+                                <li>Diagnosed physical system issues on desktops, laptops, and enterprise towers on-site, performing rapid part replacements (motherboards, drive arrays, memory).</li>
+                                <li>Managed logistics for replacement parts, adhering to technical lab protocols by verifying and returning defective components within 24 hours.</li>
+                                <li>Cultivated positive, highly rated client relationships through technical competence, punctual arrivals, and systematic follow-up.</li>
+                                <li>Escalated complex server or SAN array failures to senior engineering specialists with detailed pre-diagnostic summaries.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Hardware Diagnostics</span>
+                                <span class="tech-tag">On-Site Field Operations</span>
+                                <span class="tech-tag">Parts Logistics SLA</span>
+                                <span class="tech-tag">Customer Relationship Management</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. Unisys -->
+                    <div class="timeline-card-wrapper right">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-card">
+                            <div class="card-header-row">
+                                <span class="role-title">Field Services Engineer</span>
+                                <span class="duration-badge">Apr 2013 - Sep 2013</span>
+                            </div>
+                            <div class="company-row">
+                                <span class="company-name">Unisys</span>
+                                <span class="job-nature">Contract</span>
+                                <span class="job-location">Greater Philadelphia Area</span>
+                            </div>
+                            <p class="card-summary">Delivered hardware, network, and storage-array maintenance support for enterprise mainframes, servers, and multi-tenant clients.</p>
+                            <ul class="achievements-list">
+                                <li>Provided comprehensive tier-1/tier-2 software, hardware, and network maintenance for desktops, laptops, and rack servers.</li>
+                                <li>Executed physical disk replacements for enterprise storage array products, ensuring Zero Data Loss protocols.</li>
+                                <li>Tested, certified, and audited newly staged client workstations, network adapters, and application sets.</li>
+                                <li>Utilized enterprise ticketing queues to maintain real-time updates on active requests and service dispatches.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Enterprise Storage Systems</span>
+                                <span class="tech-tag">Server Maintenance</span>
+                                <span class="tech-tag">Client Application Auditing</span>
+                                <span class="tech-tag">SLA Incident Ticketing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Grid Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <div class="section-header-block">
+                    <span class="section-tag">CORE COMPETENCIES</span>
+                    <h2 class="section-title-modern">Skills &amp; Expertise</h2>
+                </div>
+
+                <div class="skills-modern-grid">
+                    <!-- Category 1: Systems & Directories -->
+                    <div class="skills-card">
+                        <div class="skills-icon-row">
+                            <svg viewBox="0 0 24 24" width="24" height="24" class="skill-icon"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z" fill="currentColor"/></svg>
+                            <h3>Systems &amp; Directory Services</h3>
+                        </div>
+                        <p class="skills-category-desc">Deploying, administering, and upgrading multi-platform operating systems and domain resources.</p>
+                        <div class="skills-badge-list">
+                            <span class="skill-badge">Active Directory (AD)</span>
+                            <span class="skill-badge">Windows 10 &amp; 11 Enterprise</span>
+                            <span class="skill-badge">Windows Server 2016-2022</span>
+                            <span class="skill-badge">Linux Administration</span>
+                            <span class="skill-badge">Group Policy Objects (GPOs)</span>
+                            <span class="skill-badge">LogMeIn Central &amp; Rescue</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Networking -->
+                    <div class="skills-card">
+                        <div class="skills-icon-row">
+                            <svg viewBox="0 0 24 24" width="24" height="24" class="skill-icon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 12 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L11 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.4z" fill="currentColor"/></svg>
+                            <h3>Infrastructure &amp; Networking</h3>
+                        </div>
+                        <p class="skills-category-desc">Designing, building, and diagnosing local area networks and high-availability digital telecom paths.</p>
+                        <div class="skills-badge-list">
+                            <span class="skill-badge">LAN / WAN Configuration</span>
+                            <span class="skill-badge">Routers &amp; L2/L3 Switches</span>
+                            <span class="skill-badge">Fiber Broadband (GPON)</span>
+                            <span class="skill-badge">VOIP Provisioning</span>
+                            <span class="skill-badge">IPTV Infrastructure</span>
+                            <span class="skill-badge">Traceroutes &amp; Packet Captures</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Security & Forensics -->
+                    <div class="skills-card">
+                        <div class="skills-icon-row">
+                            <svg viewBox="0 0 24 24" width="24" height="24" class="skill-icon"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z" fill="currentColor"/></svg>
+                            <h3>Security &amp; Digital Forensics</h3>
+                        </div>
+                        <p class="skills-category-desc">Ensuring defense-in-depth across client endpoints, server interfaces, and wireless spectrums.</p>
+                        <div class="skills-badge-list">
+                            <span class="skill-badge">Network Security Audits</span>
+                            <span class="skill-badge">Vulnerability Assessments</span>
+                            <span class="skill-badge">Data Backup Systems</span>
+                            <span class="skill-badge">Firewall Policies (ACLs)</span>
+                            <span class="skill-badge">Access Control Lists</span>
+                            <span class="skill-badge">Incident Response (IR)</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: Enterprise Operations -->
+                    <div class="skills-card">
+                        <div class="skills-icon-row">
+                            <svg viewBox="0 0 24 24" width="24" height="24" class="skill-icon"><path d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.11-.9-2-2-2H4c-1.11 0-2 .89-2 2v10c0 1.1.89 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z" fill="currentColor"/></svg>
+                            <h3>Service &amp; Field Engineering</h3>
+                        </div>
+                        <p class="skills-category-desc">Performing physical workstation, system deployments, diagnostics, and maintaining SLAs.</p>
+                        <div class="skills-badge-list">
+                            <span class="skill-badge">SLA &amp; KPI Management</span>
+                            <span class="skill-badge">PC &amp; Printer Diagnostics</span>
+                            <span class="skill-badge">Ticketing Software (ServiceNow/Jira)</span>
+                            <span class="skill-badge">Inventory Control</span>
+                            <span class="skill-badge">WebEx Remote webinars</span>
+                            <span class="skill-badge">Onsite Migration Projects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Highlight Container -->
+                <div class="education-block">
+                    <div class="education-card-modern">
+                        <div class="edu-icon-col">
+                            <span class="edu-cap">🎓</span>
+                        </div>
+                        <div class="edu-content-col">
+                            <div class="edu-tag">Bachelor of Science Degree</div>
+                            <h4>Network Security &amp; Technology Forensic</h4>
+                            <p class="edu-school">University of Advancing Technology</p>
+                            <p class="edu-meta">Class of 2014 — Newtown Square / Greater Philadelphia Area</p>
+                            <p class="edu-summary">Rigorous academic curriculum focusing on network penetrations, computer forensics, cryptography, database security administration, disaster recovery, and infrastructure threat modeling.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Desk Service Ticket Section (Contact Form) -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header-block">
+                    <span class="section-tag">SUBMIT REQUEST</span>
+                    <h2 class="section-title-modern">IT Service Desk Support Portal</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h3>Connect with Jonathan</h3>
+                        <p>Have an upcoming enterprise rollout, workstation migration, security audit, or complex system outage? Submit an official service ticket to pull this Regional IT specialist onto your team.</p>
+                        
+                        <div class="support-channels">
+                            <div class="channel-item">
+                                <span class="channel-icon">📧</span>
+                                <div class="channel-text">
+                                    <strong>Email Dispatch</strong>
+                                    <span>jlimportfolio@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="channel-item">
+                                <span class="channel-icon">🌐</span>
+                                <div class="channel-text">
+                                    <strong>Primary Directory</strong>
+                                    <a href="https://www.linkedin.com/in/jonathan-lim-77a9256a" target="_blank" rel="noopener noreferrer">linkedin.com/in/jonathan-lim</a>
+                                </div>
+                            </div>
+                            <div class="channel-item">
+                                <span class="channel-icon">📍</span>
+                                <div class="channel-text">
+                                    <strong>Primary Dispatch Territory</strong>
+                                    <span>Philadelphia Area, NJ &amp; PA Tri-state Region</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SLA Response Indicator -->
+                        <div class="sla-indicator-box">
+                            <div class="sla-header">
+                                <span class="sla-title">Support Team SLA Commitment</span>
+                                <span class="sla-timer-val">Within 4 Hours</span>
+                            </div>
+                            <div class="sla-progress-track">
+                                <div class="sla-progress-fill"></div>
+                            </div>
+                            <p class="sla-disclaimer">Jonathan maintains a 99.8% compliance rate with response guidelines across urgent corporate inquiries.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel">
+                        <div class="form-header">
+                            <span class="glowing-node-yellow"></span>
+                            <h4>Create New Support Ticket</h4>
+                        </div>
+                        <form id="support-incident-form" class="support-form">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="requester-name">Your Name (Requester)</label>
+                                    <input type="text" id="requester-name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="requester-email">Email Address</label>
+                                    <input type="email" id="requester-email" name="email" placeholder="john.doe@corporate.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="ticket-category">Category</label>
+                                    <select id="ticket-category" name="category" required>
+                                        <option value="" disabled selected>Select service category...</option>
+                                        <option value="migration">Workstation Migration / Rollout</option>
+                                        <option value="security">Network Security / Audit</option>
+                                        <option value="sysadmin">Active Directory / Systems Admin</option>
+                                        <option value="troubleshoot">Onsite Troubleshooting</option>
+                                        <option value="consulting">Professional Consultation</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ticket-urgency">Urgency Priority</label>
+                                    <select id="ticket-urgency" name="urgency" required>
+                                        <option value="low">Low (Non-urgent query)</option>
+                                        <option value="medium" selected>Medium (Standard schedule)</option>
+                                        <option value="high">High (Time-sensitive rollout)</option>
+                                        <option value="critical">CRITICAL (System/Network Down)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="ticket-message">Issue Description (Details, Goals, Timeline)</label>
+                                <textarea id="ticket-message" name="message" rows="5" placeholder="Please describe the project scope or system issue..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn submit-btn" id="btn-submit-ticket">
+                                <span class="submit-spinner hidden" id="submit-spinner"></span>
+                                <span class="submit-btn-text">Generate Ticket Incident</span>
+                            </button>
+                        </form>
+
+                        <!-- Ticket Created Success Panel -->
+                        <div class="ticket-receipt-card hidden" id="ticket-success-receipt">
+                            <div class="receipt-header">
+                                <div class="receipt-check">✓</div>
+                                <div class="receipt-title">
+                                    <h5>Incident Ticket Generated</h5>
+                                    <span class="ticket-number" id="receipt-ticket-id">INC-2026-0531-1002</span>
+                                </div>
+                            </div>
+                            <div class="receipt-body">
+                                <div class="receipt-meta-row">
+                                    <span><strong>Priority:</strong> <span class="badge badge-error" id="receipt-urgency-val">MEDIUM</span></span>
+                                    <span><strong>Created:</strong> <span id="receipt-created-time">2026-05-31 14:02</span></span>
+                                </div>
+                                <p class="receipt-confirm-text">Thank you. Your service incident has been dispatched directly to Jonathan Lim. A confirmation receipt has been logged, and Jonathan will reach out within his committed SLA timeline.</p>
+                                <div class="receipt-footer-actions">
+                                    <button class="btn text-btn" id="btn-reset-ticket-form">Submit Another Ticket</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="footer-container">
+            <div class="footer-row">
+                <div class="footer-branding">
+                    <span class="brand-text">JONATHAN_LIM</span>
+                    <p class="footer-tagline">Systems Administration • Network Security • Enterprise Support Specialist</p>
+                </div>
+                <div class="footer-meta-block">
+                    <div class="sys-led">
+                        <span class="pulse-dot"></span>
+                        <span class="led-label">GLOBAL_PORTFOLIO_ACTIVE</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom-row">
+                <p class="copyright">&copy; <span id="year">2026</span> Jonathan Lim. All rights reserved.</p>
+                <div class="footer-tech-specs">
+                    <span>Protocol: HTTPS/TLS</span>
+                    <span>Stack: Vanilla HTML5, CSS3, ES6 JS</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
